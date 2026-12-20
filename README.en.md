@@ -48,9 +48,9 @@ The backup file itself is sensitive: it gathers rules, relationships, costs, and
 
 After handing the backup file to a new AI, ask:
 
-> Tell me my three most important rules.
+> Tell me my three most important rules and what I'm currently working on.
 
-If it read the file properly, it should be able to state your key rules and current active work.
+If it read the file properly, it should be able to state your three most important rules and your current active work.
 
 ## Limitations
 
