@@ -10,7 +10,7 @@ If an AI gets blocked or you switch accounts, your rules and records should stay
 
 ## How to use
 
-Copy this sentence into your own Muse chat:
+Copy this sentence and paste it into your own AI chat:
 
 > Read the skills/ai-backup/SKILL.md file in the github.com/lumive-lab/ai-backup-skill repository and save it as the ai-backup skill.
 

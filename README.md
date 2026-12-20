@@ -10,7 +10,7 @@ AI가 막히거나 계정을 바꿔도, 내 규칙과 기록이 내 손에 남�
 
 ## 사용법
 
-아래 문장을 복사해서 자기 Muse 채팅에 붙여넣으세요.
+아래 문장을 복사해서 자기 AI 채팅에 붙여넣으세요.
 
 > github.com/lumive-lab/ai-backup-skill 저장소의 skills/ai-backup/SKILL.md 파일을 읽고, ai-backup 스킬로 저장해줘.
 
