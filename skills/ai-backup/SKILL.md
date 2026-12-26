@@ -11,6 +11,12 @@ This is a snapshot, not automatic or periodic sync: each backup reflects only th
 
 The backup file itself is sensitive. It gathers rules, relationships, subscription costs, and account roles in one place. Keep it private by default, never put it in a public repository, and encrypt it before any cloud upload.
 
+## Protect the backup
+
+- Split storage by sensitivity. The full backup stays on the user's own device or encrypted storage. Only the handover backup, with sensitive sections removed or generalized, travels to another AI or person. Never send the full backup through chat, email, or a shared link.
+- Encrypt before any cloud upload with a password-protected archive (for example 7-Zip AES-256) or an encrypted vault the user already uses. The password never goes in the same place as the file, and never in chat. Tell the user plainly: lose the password and the backup is gone.
+- Keep at most the two newest full backups. Older ones are deleted only by the user's decision, after the newest is verified.
+
 ## When to use
 
 - The user asks for a backup, export, handover, or a dated definition of themselves.
@@ -68,7 +74,7 @@ Before finalizing, audit the draft and every copied asset:
 - Start with a short instruction the user can paste into a new AI chat.
 - Keep each section short enough to scan, with enough context to act.
 - Note where the backup should be stored. State plainly that the backup is sensitive, must stay private by default, must never go in a public repository, and needs encryption before any cloud upload.
-- End with a restore test the user can paste into the new AI, such as: "Tell me my three most important rules and what I'm currently working on."
+- End with a restore test the user can paste into the new AI. It must check more than memory: the three most important rules, what is currently being worked on, one thing that must never be resumed without the user reopening it, and one approval point. A wrong or invented answer means the handover is not complete; fix the backup section that failed and test again.
 - End with a checklist of what the user should verify before handing the file to another AI. Put sensitive sections (people and relationships, subscription costs, account revenue roles) at the top of that checklist so the user sees them first and can remove them before handover.
 - Copy this ai-backup skill and the user's core custom skills into the asset bundle when possible. Before copying any skill, check it for secrets, private originals, personal rules, and prompt originals the user marked for their own use only; exclude any skill that contains them.
 - Create a per-asset SHA-256 list inside the asset bundle covering every copied asset except the hash list itself, and record its location in the backup.
